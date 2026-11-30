@@ -1,6 +1,11 @@
 ﻿# Changelog
 # SealSign Engine
 
+### 4.15.0
+
+
+---
+
 ### 4.13.1
 ### Funcionalidades
 - Trazas configurables para el servicio de Revoke
