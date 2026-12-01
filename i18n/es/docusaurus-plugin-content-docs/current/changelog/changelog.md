@@ -1,6 +1,14 @@
 ﻿# Changelog
 # SealSign Engine
 
+### 4.15.2
+Correcciones
+
+* Se mantiene el código de error del motor en los errores de firma devueltos por los proveedores, en lugar de sustituirlo por uno genérico.
+
+
+---
+
 ### 4.15.1
 
 
